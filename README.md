@@ -1,6 +1,7 @@
 # Space Survivor
 
-Небольшая игра на Python и Pygame.
+Небольшая игра в жанре SpaceShouter, где вы можете с помощью космического коробля стрелять по астероидам не давая им пройти к вашей Планете. 
+После 20 киллов вы можете попасть на битву с боссом, но сможете ли вы...?
 
 ## Как запустить
 1. Установить Pygame: `pip install pygame`
@@ -17,11 +18,11 @@
 
 ## Изображения игры
 
-![Фон игры](assets(photos)/background.png)
+![Фон игры](assets/imgs/background.png)
 
-![Корабль игрока](assets(photos)/player.png)
+![Корабль игрока](assets/imgs/player.png)
 
-![Враг](assets(photos)/enemy.png)
+![Враг](assets/imgs/enemy.png)
 
 ## В создании проекта участвовали:
 1. Асланов Мухаммад

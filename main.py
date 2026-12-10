@@ -13,8 +13,8 @@ pygame.display.set_caption("Space Survivor")
 clock = pygame.time.Clock()
 
 project_dir = os.path.dirname(os.path.abspath(__file__))
-photos_dir = os.path.join(project_dir, "assets(photos)")
-sounds_dir = os.path.join(project_dir, "assets(sound)")
+photos_dir = os.path.join(project_dir, "assets", "imgs")
+sounds_dir = os.path.join(project_dir, "assets", "sounds")
 
 player_image = pygame.image.load(os.path.join(photos_dir, "player.png")).convert_alpha()
 enemy_image = pygame.image.load(os.path.join(photos_dir, "enemy.png")).convert_alpha()
